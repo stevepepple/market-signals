@@ -10,7 +10,7 @@
     "price_vs_sma50_pct": -5.8,
     "price_vs_sma200_pct": -4.1,
     "drawdown_from_high": -9.8,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -24,7 +24,7 @@
     "price_vs_sma50_pct": -7,
     "price_vs_sma200_pct": -6.6,
     "drawdown_from_high": -16,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -38,7 +38,7 @@
     "price_vs_sma50_pct": 1.8,
     "price_vs_sma200_pct": -2.1,
     "drawdown_from_high": -10,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -52,7 +52,7 @@
     "price_vs_sma50_pct": -8.7,
     "price_vs_sma200_pct": -21.4,
     "drawdown_from_high": -39.4,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -66,7 +66,7 @@
     "price_vs_sma50_pct": 1.1,
     "price_vs_sma200_pct": -0.2,
     "drawdown_from_high": -6.8,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "steady"
   },
   {
@@ -80,7 +80,7 @@
     "price_vs_sma50_pct": -0.5,
     "price_vs_sma200_pct": 10.3,
     "drawdown_from_high": -6.7,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "steady"
   },
   {
@@ -94,7 +94,7 @@
     "price_vs_sma50_pct": -3.3,
     "price_vs_sma200_pct": 0,
     "drawdown_from_high": -9.5,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -108,7 +108,7 @@
     "price_vs_sma50_pct": -8.6,
     "price_vs_sma200_pct": -2.4,
     "drawdown_from_high": -16.2,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -122,7 +122,7 @@
     "price_vs_sma50_pct": -0.9,
     "price_vs_sma200_pct": -0.2,
     "drawdown_from_high": -7.8,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "steady"
   },
   {
@@ -136,7 +136,7 @@
     "price_vs_sma50_pct": 4.6,
     "price_vs_sma200_pct": -2.4,
     "drawdown_from_high": -14.3,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -150,7 +150,7 @@
     "price_vs_sma50_pct": -8.8,
     "price_vs_sma200_pct": -4.6,
     "drawdown_from_high": -15.8,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -164,7 +164,7 @@
     "price_vs_sma50_pct": -6,
     "price_vs_sma200_pct": -4.2,
     "drawdown_from_high": -10.7,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -178,7 +178,7 @@
     "price_vs_sma50_pct": -8.5,
     "price_vs_sma200_pct": -21.6,
     "drawdown_from_high": -42.1,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "accelerate"
   },
   {
@@ -192,7 +192,7 @@
     "price_vs_sma50_pct": 2.3,
     "price_vs_sma200_pct": 8.1,
     "drawdown_from_high": -4.7,
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "dca_signal": "steady"
   }
 ]
